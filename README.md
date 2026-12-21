@@ -69,6 +69,7 @@ A curated list of awesome web games you can play **instantly in your browser** â
 - [Codenames](https://codenames.game/) - An online version of the hit word-association party game.
 - [World of Solitaire](https://worldofsolitaire.com/) - Over 50 solitaire variants in a clean, no-frills interface.
 - [Lexulous](https://www.lexulous.com/) - Scrabble-style word battles against friends or the computer; guest play supported.
+- [PlaySequence (now AlignFive)](https://playsequence.app/) - Free browser version of the Sequence card-and-board game; play with friends in a private room by code, with guests joining without an account.
 - [Semantle](https://semantle.com/) - Guess the secret word using semantic similarity hints.
 - [The Wiki Game](https://www.thewikigame.com/) - Race from one Wikipedia article to another using only links; daily challenges included.
 
